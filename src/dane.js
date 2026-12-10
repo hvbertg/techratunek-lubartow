@@ -56,7 +56,7 @@ export const pytaniaFaq = [
   {
     id: 1,
     pytanie: 'Ile zazwyczaj trwa wymiana ekranu lub baterii?',
-    odpowiedz: 'Standardowe naprawy wykonujemy najczęściej tego samego dnia (od 1 do 3 godzin), a gdy potrzebne jest zamówienie części — zazwyczaj w mniej niż 24 godziny.',
+    odpowiedz: 'Standardowe naprawy wykonujemy najczęściej tego samego dnia (od 1 do 3 godzin), a gdy potrzebne jest zamówienie części, zazwyczaj w mniej niż 24 godziny.',
   },
   {
     id: 2,
@@ -66,7 +66,7 @@ export const pytaniaFaq = [
   {
     id: 3,
     pytanie: 'Czy muszę wcześniej umawiać wizytę w serwisie w Lubartowie?',
-    odpowiedz: 'Nie trzeba się umawiać – możesz przynieść telefon w godzinach otwarcia. Wysłanie formularza online pozwala nam jednak szybciej sprawdzić dostępność części.',
+    odpowiedz: 'Nie trzeba się umawiać - możesz przynieść telefon w godzinach otwarcia. Wysłanie formularza online pozwala nam jednak szybciej sprawdzić dostępność części.',
   },
   {
     id: 4,

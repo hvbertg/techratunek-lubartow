@@ -75,7 +75,7 @@ function FormularzNaprawy({
     const nazwyUslug = zaznaczonePozycje.map((p) => p.nazwa).join(', ');
     const fragmentUslug =
       zaznaczonePozycje.length > 0
-        ? ` (${nazwyUslug} – szacunkowo od ${szacowanyKoszt} zł)`
+        ? ` (${nazwyUslug} - szacunkowo od ${szacowanyKoszt} zł)`
         : '';
 
     setKomunikat({
